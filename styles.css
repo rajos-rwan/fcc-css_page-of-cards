@@ -1,0 +1,100 @@
+body {
+  background-color: lightblue;
+}
+
+/* Main container for playing cards */
+#playing-cards {
+  display: flex;
+  justify-content: center; /* horizontally center cards */
+  flex-wrap: wrap; /* allow cards to wrap */
+  gap: 20px; /* 20px space between cards */
+  padding: 20px;
+}
+
+/* Individual card */
+.card {
+  display: flex;
+  justify-content: space-between; /* space between left, middle, right */
+  width: 200px;
+  height: 300px;
+  border: 1px solid #000;
+  border-radius: 8px;
+  padding: 5px;
+  box-shadow: 2px 2px 4px rgba(0,0,0,0.2);
+  background-color: white;
+}
+
+/* Style for inner content */
+.card div {
+  font-size: 25px;
+  font-weight: bold;
+}
+
+/* Left section */
+.left {
+  align-self: flex-start; /* align at start vertically */
+}
+
+/* Middle section */
+.middle {
+  display: flex;
+  flex-direction: column; /* children in column */
+  align-self: center; /* align in center vertically */
+  text-align: center;
+}
+
+.suit {
+  font-size: 70px !important; /* BIG symbol */
+  line-height: 1; /* removes extra vertical spacing */
+}
+
+/* Right section */
+.right {
+  align-self: flex-end; /* align at end vertically */
+}
+
+/* Turn necessary items upside down*/
+.invert {
+  transform: rotate(180deg);
+}
+
+.red {
+  color: red;
+}
+
+/* CSS for Bonus 5 Cards*/
+
+/* Repeated with new class name in order to not compromise fCC tests for former cards */
+.new-card {
+  display: flex;
+  justify-content: space-between; /* space between left, middle, right */
+  width: 200px;
+  height: 300px;
+  border: 1px solid #000;
+  border-radius: 8px;
+  padding: 5px;
+  box-shadow: 2px 2px 4px rgba(0,0,0,0.2);
+  background-color: white;
+}
+
+.new-card div {
+  font-size: 25px;
+  font-weight: bold;
+}
+
+.new-middle {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 85%;
+  margin: 0 auto;
+}
+
+.column {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between; /* distribute symbols evenly vertically */
+  align-items: center;    /* center symbols horizontally in column */
+  flex: 1;  /* spreads columns horizontally */
+  font-size: 36px;        /* big suit symbols */
+}
